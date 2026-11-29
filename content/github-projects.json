@@ -12,7 +12,7 @@
     "isFork": false,
     "stars": 0,
     "readmeUrl": "https://github.com/Fabbio-Boli/pro-x2-microfone-ghub/readme",
-    "readmeExcerpt": "Microfone do Logitech PRO X 2 com fio no G HUB Versão 1.0.0 · Testada no Windows 11 Esta ponte local leva o sinal do microfone de um Logitech G PRO X 2 LIGHTSPEED ligado por cabo de 3,5 mm para uma entrada virtual reconhecida pelo G HUB. Assim, o Blue VO!CE pode processar a voz enquanto o jogo toca em estéreo pelos fones com fio. Requisitos Windows 11 e Python 3.12 ou mais recente disponível como python.exe. Logitech G HUB e o driver de áudio do PRO X 2. Página oficial do headset USBip Win2. A versão 0.9.8.1 x64 foi usada no teste. Instalador do USBip Win2 Cabo de 3,5 mm com suporte a microfon"
+    "readmeExcerpt": "Logitech PRO X 2 com fio no G HUB Testado no Windows 11 Esta ponte local permite usar os ajustes de Acústica e o Blue VO!CE do G HUB com o Logitech G PRO X 2 LIGHTSPEED ligado por cabo de 3,5 mm. Ela aplica as cinco bandas do preset ativo e o volume de saída antes de reproduzir o som nos fones com fio. O microfone passa pelo Blue VO!CE na entrada virtual do PRO X 2. Requisitos Windows 11 e Python 3.12 ou mais recente disponível como python.exe. Logitech G HUB e o driver de áudio do PRO X 2. Página oficial do headset USBip Win2. A versão 0.9.8.1 x64 foi usada no teste. Instalador do USBip Win2 "
   },
   {
     "name": "jungle-backend-challenge",
