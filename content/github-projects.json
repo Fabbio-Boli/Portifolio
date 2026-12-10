@@ -1,5 +1,20 @@
 [
   {
+    "name": "codex-automation-recommender",
+    "fullName": "Fabbio-Boli/codex-automation-recommender",
+    "description": "Independent, read-only plugin for OpenAI Codex that reviews repositories and recommends evidence-based setup improvements.",
+    "htmlUrl": "https://github.com/Fabbio-Boli/codex-automation-recommender",
+    "homepageUrl": null,
+    "language": null,
+    "topics": [],
+    "updatedAt": "2026-12-10T19:20:43Z",
+    "isArchived": false,
+    "isFork": false,
+    "stars": 11,
+    "readmeUrl": "https://github.com/Fabbio-Boli/codex-automation-recommender/readme",
+    "readmeExcerpt": "Codex Automation Recommender A third-party plugin for OpenAI Codex that reviews a code repository and recommends useful Codex setup improvements. It helps you decide whether a project would benefit from clearer AGENTS.md instructions, reusable skills, custom agents, hooks, MCP servers, a plugin package, or an existing built-in Codex feature. Recommendations must be tied to evidence in the selected repository and include benefits, trade-offs, requirements, and next steps. The plugin is an advisor. It does not install tools, edit files, change settings, enable hooks, or connect services. You dec"
+  },
+  {
     "name": "pro-x2-microfone-ghub",
     "fullName": "Fabbio-Boli/pro-x2-microfone-ghub",
     "description": "Ponte para usar o microfone com fio do Logitech PRO X 2 com Blue VO!CE no Windows.",
@@ -28,21 +43,6 @@
     "stars": 0,
     "readmeUrl": "https://github.com/Fabbio-Boli/jungle-backend-challenge/readme",
     "readmeExcerpt": "Jungle Gaming — processador de transações de apostas Este projeto implementa o backend financeiro do challenge Jungle Gaming. Ele recebe operações de carteiras, aplica as regras de apostas e registra um histórico consultável e reconciliável. O foco é processar mensagens repetidas, falhas e operações concorrentes sem duplicar ou perder movimentos financeiros. O repositório entrega uma API HTTP e processos independentes para consumo de mensagens, publicação de eventos e resolução de referências. Não inclui interface gráfica nem autenticação por provedor. A exceção à autenticação está prevista na"
-  },
-  {
-    "name": "codex-automation-recommender",
-    "fullName": "Fabbio-Boli/codex-automation-recommender",
-    "description": "Independent, read-only plugin for OpenAI Codex that reviews repositories and recommends evidence-based setup improvements.",
-    "htmlUrl": "https://github.com/Fabbio-Boli/codex-automation-recommender",
-    "homepageUrl": null,
-    "language": null,
-    "topics": [],
-    "updatedAt": "2026-11-06T17:44:38Z",
-    "isArchived": false,
-    "isFork": false,
-    "stars": 7,
-    "readmeUrl": "https://github.com/Fabbio-Boli/codex-automation-recommender/readme",
-    "readmeExcerpt": "Codex Automation Recommender A third-party plugin for OpenAI Codex that reviews a code repository and recommends useful Codex setup improvements. It helps you decide whether a project would benefit from clearer AGENTS.md instructions, reusable skills, custom agents, hooks, MCP servers, a plugin package, or an existing built-in Codex feature. Recommendations must be tied to evidence in the selected repository and include benefits, trade-offs, requirements, and next steps. The plugin is an advisor. It does not install tools, edit files, change settings, enable hooks, or connect services. You dec"
   },
   {
     "name": "Fabbio-Boli",
