@@ -1,5 +1,20 @@
 [
   {
+    "name": "rpa-kogui",
+    "fullName": "Fabbio-Boli/rpa-kogui",
+    "description": "Desafio técnico de RPA com Selenium, FastAPI, APScheduler e SQLite.",
+    "htmlUrl": "https://github.com/Fabbio-Boli/rpa-kogui",
+    "homepageUrl": null,
+    "language": "Python",
+    "topics": [],
+    "updatedAt": "2026-12-11T23:17:32Z",
+    "isArchived": false,
+    "isFork": false,
+    "stars": 0,
+    "readmeUrl": "https://github.com/Fabbio-Boli/rpa-kogui/readme",
+    "readmeExcerpt": "RPA de consultas Kogui Este programa lê a fila de consultas pendentes, confere cada consulta na agenda pelo navegador e, após confirmar visualmente o agendamento, solicita a baixa da consulta na Kogui. Cada execução e seus resultados ficam registrados em um banco SQLite local. Requisitos Python 3.10 ou superior Google Chrome instalado Acesso à rede para instalar as dependências e, na primeira execução do Selenium, obter um ChromeDriver compatível quando necessário Protocolo de acesso fornecido para o ambiente de avaliação No PowerShell, crie o ambiente virtual a partir desta pasta. Se py não e"
+  },
+  {
     "name": "codex-automation-recommender",
     "fullName": "Fabbio-Boli/codex-automation-recommender",
     "description": "Independent, read-only plugin for OpenAI Codex that reviews repositories and recommends evidence-based setup improvements.",
