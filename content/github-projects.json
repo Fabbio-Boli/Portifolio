@@ -1,5 +1,20 @@
 [
   {
+    "name": "via-clara",
+    "fullName": "Fabbio-Boli/via-clara",
+    "description": "Via Clara — Motor de cotações de proteção veicular com Next.js, TypeScript e Supabase.",
+    "htmlUrl": "https://github.com/Fabbio-Boli/via-clara",
+    "homepageUrl": "https://via-clara-swart.vercel.app",
+    "language": "TypeScript",
+    "topics": [],
+    "updatedAt": "2026-12-15T22:04:31Z",
+    "isArchived": false,
+    "isFork": false,
+    "stars": 0,
+    "readmeUrl": "https://github.com/Fabbio-Boli/via-clara/readme",
+    "readmeExcerpt": "Via Clara · Motor de cotações de proteção veicular Desenvolvi o Via Clara para que o vendedor possa comparar planos, negociar valores e enviar uma proposta que o cliente abre no celular. O desafio central foi manter o preço que o cliente recebeu mesmo quando a tabela muda. Para isso, separei a simulação da emissão e preservei cada cotação no histórico. Aplicação com login · Manual ilustrado em PDF · Telas do produto · Evidências dos testes Para conhecer o projeto sem uma conta, abra o comparativo de planos e a proposta no celular. Também é possível executar o motor com dados fictícios sem conf"
+  },
+  {
     "name": "rpa-kogui",
     "fullName": "Fabbio-Boli/rpa-kogui",
     "description": "Desafio técnico de RPA com Selenium, FastAPI, APScheduler e SQLite.",
